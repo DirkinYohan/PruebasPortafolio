@@ -1,0 +1,3 @@
+module.exports=[52455,a=>{a.v({className:"unifrakturcook_8754a9ea-module__7G9KXG__className"})},27572,a=>{"use strict";a.s(["default",()=>f,"metadata",()=>e],27572);var b=a.i(7997),c=a.i(52455);let d={className:c.default.className,style:{fontFamily:"'UnifrakturCook', 'UnifrakturCook Fallback'",fontWeight:700,fontStyle:"normal"}};null!=c.default.variable&&(d.variable=c.default.variable);let e={title:"Portafolio Dirkin",description:"Portafolio de Programador"};function f({children:a}){return(0,b.jsx)("html",{lang:"es",children:(0,b.jsx)("body",{className:d.className,children:a})})}}];
+
+//# sourceMappingURL=%5Broot-of-the-server%5D__3949604b._.js.map
