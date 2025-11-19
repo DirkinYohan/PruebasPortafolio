@@ -5217,7 +5217,7 @@ var _s = __turbopack_context__.k.signature();
 function Page() {
     _s();
     const [lang, setLang] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("es");
-    const [darkMode, setDarkMode] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(true);
+    const [darkMode, setDarkMode] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false); // Cambiado de true a false
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("main", {
         className: "transition-colors duration-500 ".concat(darkMode ? "bg-gray-900 text-white" : "bg-white text-black"),
         children: [
@@ -5294,7 +5294,7 @@ function Page() {
         columnNumber: 5
     }, this);
 }
-_s(Page, "7KzLjcwfRCe0E7fOcGM7/6Rjl8Y=");
+_s(Page, "zjQHGeYcJ/Z2q/x4ahUYkplSktw=");
 _c = Page;
 var _c;
 __turbopack_context__.k.register(_c, "Page");

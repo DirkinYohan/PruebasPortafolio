@@ -12,7 +12,7 @@ import Footer from './components/Footer';
 
 export default function Page() {
   const [lang, setLang] = useState<"es" | "en">("es");
-  const [darkMode, setDarkMode] = useState(true);
+  const [darkMode, setDarkMode] = useState(false); // Cambiado de true a false
 
   return (
     <main
